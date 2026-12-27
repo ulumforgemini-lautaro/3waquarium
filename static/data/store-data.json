@@ -1,0 +1,297 @@
+{
+  "store": {
+    "name": "3W Aquarium",
+    "city": "Trenggalek",
+    "province": "Jawa Timur",
+    "whatsappNumber": "08123456789",
+    "whatsappGreeting": "Halo 3W Aquarium, saya ingin memesan:"
+  },
+  "categories": [
+    { "id": "aquarium", "name": "Akuarium", "shortName": "Akuarium", "icon": "▱", "iconImage": "/images/categories/aquarium.webp", "description": "Tank dan set akuarium" },
+    { "id": "fish", "name": "Ikan Hias", "shortName": "Ikan hias", "icon": "🐠", "iconImage": "/images/categories/fish.webp", "description": "Ikan pilihan untuk akuarium" },
+    { "id": "plants", "name": "Tanaman Air", "shortName": "Tanaman", "icon": "🌿", "iconImage": "/images/categories/plants.webp", "description": "Tanaman dan dekorasi" },
+    { "id": "food", "name": "Pakan & Nutrisi", "shortName": "Pakan", "icon": "◉", "iconImage": "/images/categories/food.webp", "description": "Pakan untuk ikan sehat" },
+    { "id": "filters", "name": "Filter & Pompa", "shortName": "Filter", "icon": "▥", "iconImage": "/images/categories/filter.webp", "description": "Jaga air tetap bersih" },
+    { "id": "lighting", "name": "Lampu Akuarium", "shortName": "Lampu", "icon": "☼", "iconImage": "/images/categories/lighting.webp", "description": "Pencahayaan yang pas" },
+    { "id": "substrate", "name": "Substrat", "shortName": "Substrat", "icon": "◌", "iconImage": "/images/categories/substrate.webp", "description": "Dasar akuarium pilihan" },
+    { "id": "care", "name": "Perawatan", "shortName": "Perawatan", "icon": "✚", "iconImage": "/images/categories/care.webp", "description": "Kebutuhan air dan kesehatan" }
+  ],
+  "products": [
+    {
+      "id": "aq-1",
+      "name": "Aquarium Kaca Mini 20 cm",
+      "category": "aquarium",
+      "price": 45000,
+      "oldPrice": 60000,
+      "rating": 4.9,
+      "reviewCount": 28,
+      "stock": 8,
+      "badge": "Pilihan",
+      "featured": true,
+      "bestseller": true,
+      "image": "/images/products/tank-1522069169874.webp",
+      "description": "Akuarium kaca minimalis untuk ikan cupang dan ikan hias ukuran kecil.",
+      "details": ["Ukuran 20 × 15 × 15 cm", "Kaca transparan", "Cocok untuk meja kerja"]
+    },
+    {
+      "id": "filter-internal-aquarium",
+      "name": "Filter Internal Aquarium",
+      "category": "filters",
+      "price": 65000,
+      "rating": 4.8,
+      "reviewCount": 19,
+      "stock": 12,
+      "badge": "",
+      "featured": true,
+      "bestseller": true,
+      "image": "/images/products/filter-internal-aquarium.jpg",
+      "description": "Filter celup untuk membantu menyaring kotoran aquarium.",
+      "details": ["Dipasang di dalam aquarium", "Membantu sirkulasi air", "Kapasitas menyesuaikan ukuran aquarium"]
+    },
+    {
+      "id": "plants-set",
+      "name": "Amazon Sword",
+      "category": "plants",
+      "price": 20000,
+      "oldPrice": 25000,
+      "rating": 4.9,
+      "reviewCount": 24,
+      "stock": 15,
+      "badge": "Favorit",
+      "featured": true,
+      "bestseller": true,
+      "image": "/images/products/plants-1501004318641.jpg",
+      "description": "Tanaman berdaun lebar untuk mempercantik bagian belakang aquarium.",
+      "details": ["Cocok untuk aquarium sedang", "Ditanam pada substrat", "Membutuhkan nutrisi dan pencahayaan memadai"]
+    },
+    {
+      "id": "food-500",
+      "name": "Pelet Cupang 20 gram",
+      "category": "food",
+      "price": 3000,
+      "rating": 4.7,
+      "reviewCount": 32,
+      "stock": 20,
+      "badge": "",
+      "featured": true,
+      "bestseller": false,
+      "image": "/images/products/pelet-cupang.webp",
+      "description": "Pakan harian untuk membantu memenuhi kebutuhan nutrisi ikan hias. Simpan di tempat kering dan tertutup.",
+      "details": ["Kemasan 20 gram", "Pakan harian ikan hias", "Periksa petunjuk pada kemasan"]
+    },
+    {
+      "id": "rock-kit",
+      "name": "Aquascape Soil 500 gr",
+      "category": "substrate",
+      "price": 18000,
+      "rating": 4.8,
+      "reviewCount": 16,
+      "stock": 10,
+      "badge": "",
+      "featured": true,
+      "bestseller": false,
+      "image": "/images/products/soil-substrat.jpg",
+      "description": "Media tanam khusus untuk membantu menunjang pertumbuhan tanaman aquascape.",
+      "details": ["Butiran soil", "Mendukung pertumbuhan akar", "Sesuaikan dengan jenis tanaman"]
+    },
+    {
+      "id": "betta-blue",
+      "name": "Ikan Cupang Pilihan",
+      "category": "fish",
+      "price": 35000,
+      "rating": 4.9,
+      "reviewCount": 21,
+      "stock": 5,
+      "badge": "Stok terbatas",
+      "featured": true,
+      "bestseller": true,
+      "image": "/images/products/cupang.jpg",
+      "description": "Ikan cupang dengan bentuk sirip lebar dan warna yang menarik.",
+      "details": ["Varian warna mengikuti stok", "Dipilih berdasarkan kondisi ikan", "Cocok untuk koleksi"]
+    },
+    {
+      "id": "neon-school",
+      "name": "Ikan Neon Tetra",
+      "category": "fish",
+      "price": 12000,
+      "rating": 4.8,
+      "reviewCount": 17,
+      "stock": 18,
+      "badge": "",
+      "featured": false,
+      "bestseller": true,
+      "image": "/images/products/tetra-neon.jpg",
+      "description": "Ikan kecil dengan garis biru dan merah yang mencolok.",
+      "details": ["Ikan schooling", "Disarankan dipelihara berkelompok", "Cocok untuk aquascape"]
+    },
+    {
+      "id": "led-light",
+      "name": "Lampu LED WRGB Aquascape",
+      "category": "lighting",
+      "price": 68000,
+      "rating": 4.6,
+      "reviewCount": 12,
+      "stock": 7,
+      "badge": "",
+      "featured": false,
+      "bestseller": true,
+      "image": "/images/products/led-aquarium.jpg",
+      "description": "Lampu LED dengan kombinasi warna untuk kebutuhan aquascape.",
+      "details": ["Kombinasi white, red, green, blue", "Membantu menunjang pertumbuhan tanaman sesuai spesifikasi", "Cocok untuk aquascape"]
+    },
+    {
+      "id": "sipon-aquarium",
+      "name": "Sifon Penguras Aquarium",
+      "category": "care",
+      "price": 25000,
+      "oldPrice": 30000,
+      "rating": 4.7,
+      "reviewCount": 14,
+      "stock": 9,
+      "badge": "",
+      "featured": false,
+      "bestseller": false,
+      "image": "/images/products/sipon.webp",
+      "description": "Alat untuk menyedot kotoran dan membantu mengganti air aquarium.",
+      "details": ["Selang penyedot", "Membantu membersihkan dasar aquarium", "Praktis digunakan"]
+    },
+    {
+      "id": "aq-2",
+      "name": "Paket Mulai Akuarium Mini",
+      "category": "aquarium",
+      "price": 95000,
+      "oldPrice": 130000,
+      "rating": 4.9,
+      "reviewCount": 11,
+      "stock": 4,
+      "badge": "Hemat",
+      "featured": false,
+      "bestseller": false,
+      "image": "/images/products/akuarium-40cm.jpg",
+      "description": "Aquarium serbaguna untuk ikan guppy, molly, tetra, dan ikan hias lainnya.",
+      "details": ["Ukuran 40 cm", "Kaca bening", "Mudah dipadukan dengan filter"]
+    },
+    {
+      "id": "aq-3",
+      "name": "Aquarium Akrilik Mini",
+      "category": "aquarium",
+      "price": 28000,
+      "oldPrice": 35000,
+      "rating": 4.9,
+      "reviewCount": 12,
+      "stock": 4,
+      "badge": "Hemat",
+      "featured": false,
+      "bestseller": false,
+      "image": "/images/products/aquarium-mini-akrilik.jpg",
+      "description": "Wadah ikan berbahan akrilik yang ringan dan praktis.",
+      "details": ["Material akrilik transparan","Mudah dipindahkan","Cocok untuk display ikan kecil"]
+    }
+  ],
+  "promotions": [
+    {
+      "id": "starter-week",
+      "title": "Hemat untuk mulai hobi",
+      "description": "Dapatkan harga spesial pada pilihan paket akuarium selama persediaan promo masih ada.",
+      "active": true,
+      "label": "PROMO PILIHAN",
+      "productIds": ["sipon-aquarium", "plants-set"]
+    }
+  ],
+  "collections": [
+    {
+      "title": "Dunia Air Tawar",
+      "subtitle": "Warna-warni yang menenangkan",
+      "category": "fish",
+      "image": "/images/products/tetra-neon.jpg"
+    },
+    {
+      "title": "Sudut Aquascape",
+      "subtitle": "Sentuhan hijau di rumah",
+      "category": "plants",
+      "image": "/images/products/plants-1501004318641.jpg"
+    },
+    {
+      "title": "Perlengkapan Filter",
+      "subtitle": "Membantu sirkulasi air tetap bersih",
+      "category": "filters",
+      "image": "/images/products/filter-internal-aquarium.jpg"
+    },
+    {
+      "title": "Akuarium Mungil",
+      "subtitle": "Kecil ukurannya, besar pesonanya",
+      "category": "aquarium",
+      "image": "/images/products/tank-1522069169874.webp"
+    }
+  ],
+  "guides": [
+    {
+      "title": "Langkah awal menyiapkan akuarium",
+      "category": "Panduan pemula",
+      "icon": "01",
+      "description": "Kenali perlengkapan dasar sebelum membawa pulang ikan."
+    },
+    {
+      "title": "Rutinitas sederhana merawat ikan",
+      "category": "Perawatan ikan",
+      "icon": "02",
+      "description": "Kebiasaan kecil yang membantu ikan tetap nyaman."
+    },
+    {
+      "title": "Menjaga air tetap jernih",
+      "category": "Kualitas air",
+      "icon": "03",
+      "description": "Pahami perawatan filter dan penggantian air."
+    },
+    {
+      "title": "Mengenal tanaman untuk aquascape",
+      "category": "Tanaman air",
+      "icon": "04",
+      "description": "Pilih tanaman yang sesuai dengan setup dan pengalamanmu."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Nadia P.",
+      "location": "Trenggalek",
+      "rating": 5,
+      "text": "Dibantu pilih perlengkapan yang cocok untuk akuarium pertama. Penjelasannya ramah dan mudah dimengerti."
+    },
+    {
+      "name": "Dimas R.",
+      "location": "Pogalan",
+      "rating": 5,
+      "text": "Pilihan produknya menarik dan proses tanya stok lewat WhatsApp cukup praktis."
+    },
+    {
+      "name": "Rani A.",
+      "location": "Jawa Timur",
+      "rating": 5,
+      "text": "Tanaman sampai dengan baik dan aku jadi punya inspirasi untuk merapikan aquascape di rumah."
+    },
+    {
+      "name": "Arif W.",
+      "location": "Trenggalek",
+      "rating": 5,
+      "text": "Responsnya cepat dan saya dibantu memastikan ukuran filter yang cocok dengan tank di rumah."
+    },
+    {
+      "name": "Maya S.",
+      "location": "Panggul",
+      "rating": 5,
+      "text": "Paket perlengkapannya praktis untuk pemula. Saya jadi lebih paham apa saja yang perlu disiapkan."
+    },
+    {
+      "name": "Bima K.",
+      "location": "Jawa Timur",
+      "rating": 5,
+      "text": "Pilihan tanamannya bagus dan saya suka bisa tanya cara perawatannya sebelum membeli."
+    }
+  ],
+  "policies": {
+    "shipping": "Jangkauan dan ongkir dikonfirmasi melalui WhatsApp sebelum pesanan disetujui. Pengiriman ikan hidup menyesuaikan area dan kondisi.",
+    "payment": "Metode pembayaran dikonfirmasi langsung oleh admin setelah stok dan ongkir dipastikan.",
+    "liveAnimals": "Stok dan kondisi ikan hidup dikonfirmasi kembali. Untuk sementara, utamakan pengambilan langsung atau pengiriman lokal yang disetujui admin.",
+    "complaints": "Jika ada kendala, hubungi toko segera setelah pesanan diterima dan sertakan foto atau video agar dapat ditinjau."
+  }
+}
