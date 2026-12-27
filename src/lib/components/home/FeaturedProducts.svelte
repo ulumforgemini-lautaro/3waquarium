@@ -62,7 +62,11 @@
 			>Lihat semua produk <span>→</span></button
 		>
 	</div>
-	<div class="product-grid product-grid-featured" id="featured-products" hidden={isEmpty}>
+	<div
+		class={`product-grid product-grid-featured${shouldShowAll ? ' product-grid-expanded' : ''}`}
+		id="featured-products"
+		hidden={isEmpty}
+	>
 		{#each visibleProducts as product (product.id)}
 			<ProductCard
 				{product}
